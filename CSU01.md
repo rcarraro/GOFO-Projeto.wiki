@@ -7,3 +7,24 @@
 | Pré-Condição | Informação do usuário para registar no sistema |
 | Pós Condição | Página Perfil do Usuário |
 | Critério de Aceitação | **Dado** que estou na página de inscrição. **Quando** preencho o “Nome de usuário” e “Senha” e “e-mail” e outros campos com minhas credenciais de autenticação e clico no botão Inscrever-se. **Então** o sistema criará um perfil para mim |
+
+## Cenários
+
+### Cenário Normal
+
+| Ação do Ator | Resposta do Sistema |
+| - | - |
+| 1. Usuário entra com o nome                | 2. Sistema salva os dados até a verificação.  |
+| 3. Usuário entra com e-mail                | 4. Sistema salva os dados até a verificação.  | 
+| 5. Usuário entra com a senha               | 6. Sistema salva os dados até a verificação.  |
+| 7. Usuário entrar com o telefone           | 8. Sistema salva os dados até a verificação.  |
+| 9. Usuário entrar com a localização padrão | 10. Sistema salva os dados até a verificação. |
+| 11. Usuário clica em enviar                | 11. Sistema salva os dados.                   |
+
+### Exceção Cenário 
+
+| Ação do Ator | Resposta do Sistema |
+| - | - |
+| 1. Usuário digita números no nome ou coloca em domínio de e-mail errado | 2. O sistema se recusa a salvar os dados errados.  |
+
+
