@@ -32,15 +32,15 @@
 
 > [• CSU02 – Inscrição para o Playground](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU02)
 
-> [• CSU03 – ]()
+> [• CSU03 – Cancelar reserva](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU03)
 
-> [• CSU04 – ]()
+> [• CSU04 – ](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU04)
 
-> [• CSU05 – ]()
+> [• CSU05 – ](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU05)
 
-> [• CSU06 – ]()
+> [• CSU06 – ](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU06)
 
-> [• CSU07 – ]()
+> [• CSU07 – ](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU07)
 
 ## Casos de Teste
 
