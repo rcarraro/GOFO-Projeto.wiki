@@ -8,7 +8,7 @@
 
 [• Protótipos](https://github.com/rcarraro/GOFO-Projeto/wiki/Protótipos)
 
-[• Requerimentos Funcionais]()
+[• Requerimentos](https://github.com/rcarraro/GOFO-Projeto/wiki/Requerimentos)
 
 [• Documentos Originais](https://github.com/rcarraro/GOFO-Projeto/wiki/Documentos-Originais)
 
