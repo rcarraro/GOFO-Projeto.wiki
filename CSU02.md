@@ -1,7 +1,7 @@
 |               | Caso de Uso   |
 | ------------- | ------------- |
 | ID do Caso de Uso | CSU02 |
-| Nome do Caso de Uso | Registro de usuários |
+| Nome do Caso de Uso | Inscrição para o Playground |
 | Atores       | Jogador, Dono do Playground |
 | Descrição | **Como** jogador, dono de playground. **Gosto** de poder inserir minhas informações para criar meu perfil. **Então** adicionarei meu nome, id, senha, e-mail, número de telefone e localização padrão como minhas informações para ter perfil.|
 | Pré-Condição | Informação do usuário para registar no sistema |
