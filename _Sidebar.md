@@ -6,7 +6,7 @@
 
 [• Diagrama de Casos de Uso](https://github.com/rcarraro/GOFO-Projeto/wiki/Diagrama-de-Casos-de-Uso)
 
-[• Protótipos]()
+[• Protótipos](https://github.com/rcarraro/GOFO-Projeto/wiki/Protótipos)
 
 [• Documentos Originais]()
 
