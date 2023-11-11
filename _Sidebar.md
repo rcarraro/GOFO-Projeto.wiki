@@ -16,7 +16,7 @@
 
 ## Projeto Orientado a Objetos
 
-> [• Diagrama de Classes Principal ]()
+> [• Diagrama de Classes Principal ](https://github.com/rcarraro/GOFO-Projeto/wiki/Diagrama-de-Classe)
 
 > [• Diagrama de Classes de Interação ]()
 
