@@ -14,7 +14,7 @@
 
 > [- CSU01 –  ](https://github.com/Batacoito/Ticket-Machine/wiki/CSU01-%E2%80%93-Inserir-dinheiro)
 
-> [- CSU02 – (https://github.com/Batacoito/Ticket-Machine/wiki/CSU02-%E2%80%93-Solicitar-bilhete)
+> [- CSU02 – ](https://github.com/Batacoito/Ticket-Machine/wiki/CSU02-%E2%80%93-Solicitar-bilhete)
 
 > [- CSU03 – ](https://github.com/Batacoito/Ticket-Machine/wiki/CSU03-%E2%80%93-Solicitar-troco)
 
