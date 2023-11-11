@@ -3,10 +3,13 @@
 | ID do Caso de Uso | CSU02 |
 | Nome do Caso de Uso | Inscrição para o Playground |
 | Atores       | Dono do Playground |
-| Descrição | **Como* proprietário de um parque infantil. Gosto de poder inserir as informações do meu playground para adicioná-lo no aplicativo. Então adicionarei informações do meu playground como nome, localização, tamanho, horários disponíveis, preço por hora e período de cancelamento.|
+| Descrição | **Como** proprietário de um parque infantil. **Gosto** de poder inserir as informações do meu playground para adicioná-lo no aplicativo. **Então** adicionarei informações do meu playground como nome, localização, tamanho, horários disponíveis, preço por hora e período de cancelamento.|
 | Pré-Condição | Informação do usuário para registar no sistema |
-| Pós Condição | Página Perfil do Usuário |
-| Critério de Aceitação | **Dado** que estou na página de inscrição. **Quando** preencho o “Nome de usuário” e “Senha” e “e-mail” e outros campos com minhas credenciais de autenticação e clico no botão Inscrever-se. **Então** o sistema criará um perfil para mim |
+| Pós Condição | Página de informações do Playground |
+
+## Dicionário
+
+
 
 ## Cenários
 
