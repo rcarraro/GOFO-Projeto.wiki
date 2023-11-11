@@ -35,4 +35,12 @@
 ### Tela: Perfil do jogador e dono do playground #2
 ![image](https://github.com/rcarraro/GOFO-Projeto/assets/91508134/8002053e-9b06-4420-ada8-1b044a529a6d)
 
+## Dicionário dos Dados
+
+| Label do Elemento | Tipo/Tamanho | Validação dos Dados / Regra de Negócio |
+| - | - | - |
+| Username | String/15| Verificar tipo Username |
+| Senha  | String/20 | Verificar regras senha (Deve ter @, #,...). |
+| E-mail | String/20 | Verificar se o e-mail tem (@example.com). |
+| Telefone | Integer/12 | Verificar se o campo tem números ou não. |
 
