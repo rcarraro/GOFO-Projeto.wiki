@@ -10,7 +10,7 @@
 
 [• Requerimentos Funcionais]()
 
-[• Documentos Originais]()
+[• Documentos Originais](https://github.com/rcarraro/GOFO-Projeto/wiki/Documentos-Originais)
 
 ## Casos de Uso
 
