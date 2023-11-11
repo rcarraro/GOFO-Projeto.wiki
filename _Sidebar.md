@@ -1,6 +1,6 @@
 # GOFO - Menu
 
-[• Página Inicial](https://github.com/Batacoito/Ticket-Machine/wiki/Ticket-Machine)
+[• Página Inicial](https://github.com/rcarraro/GOFO-Projeto/wiki/Página-Inicial)
 
 [• Catálogo de Atores](https://github.com/Batacoito/Ticket-Machine/wiki/Cat%C3%A1logo-dos-Atores)
 
