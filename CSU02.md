@@ -3,9 +3,10 @@
 | ID do Caso de Uso | CSU02 |
 | Nome do Caso de Uso | Inscrição para o Playground |
 | Atores       | Dono do Playground |
-| Descrição | **Como** proprietário de um parque infantil. **Gosto** de poder inserir as informações do meu playground para adicioná-lo no aplicativo. **Então** adicionarei informações do meu playground como nome, localização, tamanho, horários disponíveis, preço por hora e período de cancelamento.|
+| Descrição | **Como** proprietário de um playground. **Gosto** de poder inserir as informações do meu playground para adicioná-lo no aplicativo. **Então** adicionarei informações do meu playground como nome, localização, tamanho, horários disponíveis, preço por hora e período de cancelamento.|
 | Pré-Condição | Informação do usuário para registar no sistema |
 | Pós Condição | Página de informações do Playground |
+| Critério de Aceitação | **Dado** o proprietário do playground na página de criação do playground. **Quando** ele preenche o “local” e “horários disponíveis” e “preço por hora” e outros campos e clica no botão Enviar solicitação ao administrador. **Em seguida**, o sistema enviará uma solicitação ao administrador e criará um playground |
 
 ## Cenários
 
@@ -13,26 +14,23 @@
 
 | Ação do Ator | Resposta do Sistema |
 | - | - |
-| 1. Usuário entra com o nome                | 2. Sistema salva os dados até a verificação.  |
-| 3. Usuário entra com e-mail                | 4. Sistema salva os dados até a verificação.  | 
-| 5. Usuário entra com a senha               | 6. Sistema salva os dados até a verificação.  |
-| 7. Usuário entrar com o telefone           | 8. Sistema salva os dados até a verificação.  |
-| 9. Usuário entrar com a localização padrão | 10. Sistema salva os dados até a verificação. |
-| 11. Usuário clica em enviar                | 11. Sistema salva os dados.                   |
+| 1. Digite o local.                                 | 2. O sistema salva os dados até a verificação. |
+| 3. Digite o tamanho.                               | 4. Sistema salve os dados até a verificação.   | 
+| 5. Insira os horários disponíveis.                 | 6- Sistema salve os dados até a verificação.   |
+| 7. Insira o preço por hora.                        | 8. Sistema salva os dados até a verificação.   |
+| 9. Insira o período de cancelamento.               | 10. Sistema salve os dados até a verificação.  |
+| 11. Clique em enviar solicitação ao administrador. | 11.Sistema salva os dados e cria playground.   |
 
 ### Exceção Cenário 
 
 | Ação do Ator | Resposta do Sistema |
 | - | - |
-| 1. Usuário digita números no nome ou coloca em domínio de e-mail errado | 2. O sistema se recusa a salvar os dados errados.  |
+| 1. O usuário não insere um campo nos campos de entrada.  | 2. O sistema envia mensagem, por favor insira este campo.  |
 
 ## Desing de Tela
 
-### Tela: Cadastro e Login #1 
-![image](https://github.com/rcarraro/GOFO-Projeto/assets/91508134/83d81273-cd1e-49e7-8540-ed2fbe960693)
-
-### Tela: Perfil do jogador e dono do playground #2
-![image](https://github.com/rcarraro/GOFO-Projeto/assets/91508134/8002053e-9b06-4420-ada8-1b044a529a6d)
+### Tela: Adicionar playground #1 
+![image](https://github.com/rcarraro/GOFO-Projeto/blob/master/Gofo%20UI%20design/Add%20Playground%20Page.png)
 
 ## Dicionário dos Dados
 
