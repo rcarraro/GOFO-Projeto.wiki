@@ -9,8 +9,7 @@
 | 2           | Player             | Uma classe que herda UserAccount, permite ao jogador reservar playgrounds e realizar funcionalidades do jogador. |
 | 3           | PlaygroungOwner    | Uma classe que herda UserAccount, permite ao proprietário adicionar (possuir) playgrounds e controlá-los e fazer mais funcionalidades. |
 | 4           | Playground         | Uma classe que contém os atributos e operações que são feitas em um Playground e é propriedade de um PlaygroundOwner. |
-| 5           | PlayGroundSchedule | Cada aula deve ter a classe PlayGroundSchedule, ela salva todo o tempo de reserva do playground todos os dias e exibirá todos os horários e usará para outras funcionalidades como setschedule e displayFreeSlots e permitirá ao proprietário
-atualize os slots do playground se ele quiser. |
+| 5           | PlayGroundSchedule | Cada aula deve ter a classe PlayGroundSchedule, ela salva todo o tempo de reserva do playground todos os dias e exibirá todos os horários e usará para outras funcionalidades como setschedule e displayFreeSlots e permitirá ao proprietário atualize os slots do playground se ele quiser. |
 | 6           | eWallet            | Classe que tem a responsabilidade de controlar as operações financeiras do sistema, podendo ser conectada a um método externo como o Fawry, sendo que qualquer usuário deve possuir uma eWallet. |
 | 7           | Administrator      | Uma classe que pode realizar operações especiais relativas a playgrounds, como excluir ou suspender um playground e visualizar todas as reclamações e realizar outras funcionalidades. 
 | 8           | SystemUI           | Uma classe de limite para permitir que os usuários se inscrevam e façam login no sistema, |
