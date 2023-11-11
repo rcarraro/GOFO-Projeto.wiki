@@ -14,7 +14,7 @@
 
 ## Casos de Uso
 
-> [- CSU01 –  ]()
+> [- CSU01 –  ](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU01)
 
 > [- CSU02 – ]()
 
