@@ -31,7 +31,7 @@
 15. O jogador cancela uma reserva (dentro do período de cancelamento).
 
 
-## Requerimentos Funcionais:
+## Requerimentos Não Funcionais:
 
 |                | Detalhes|
 | ------------- | ------------- |
