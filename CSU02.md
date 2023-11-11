@@ -7,12 +7,6 @@
 | Pré-Condição | Informação do usuário para registar no sistema |
 | Pós Condição | Página de informações do Playground |
 
-## Dicionário
-
-| Etiqueta do Elemento | Tipo/Comprimento | Validação de Dados / Regra de negócios |
-|----------------------|------------------|----------------------------------------|
-
-
 ## Cenários
 
 ### Cenário Normal
