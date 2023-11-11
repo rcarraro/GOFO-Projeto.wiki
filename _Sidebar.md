@@ -30,7 +30,7 @@
 
 > [• CSU01 – Registro de Usuários](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU01)
 
-> [• CSU02 – ]()
+> [• CSU02 – Inscrição para o Playground](https://github.com/rcarraro/GOFO-Projeto/wiki/Inscrição-para-o-playground)
 
 > [• CSU03 – ]()
 
