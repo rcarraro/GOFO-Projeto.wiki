@@ -9,6 +9,8 @@
 
 ## Dicionário
 
+| Etiqueta do Elemento | Tipo/Comprimento | Validação de Dados / Regra de negócios |
+|----------------------|------------------|----------------------------------------|
 
 
 ## Cenários
