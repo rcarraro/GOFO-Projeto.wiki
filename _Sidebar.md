@@ -12,30 +12,36 @@
 
 [• Documentos Originais](https://github.com/rcarraro/GOFO-Projeto/wiki/Documentos-Originais)
 
-## Casos de Uso
-
-> [- CSU01 – Registro de Usuários](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU01)
-
-> [- CSU02 – ]()
-
-> [- CSU03 – ]()
-
-> [- CSU04 – ]()
-
-> [- CSU05 – ]()
-
-> [- CSU06 – ]()
-
-> [- CSU07 – ]()
-
 ## Projeto Orientado a Objetos
 
-> [- Diagrama de Classes Principal ]()
+> [• Diagrama de Classes Principal ]()
 
-> [- Diagrama de Classes de Interação ]()
+> [• Diagrama de Classes de Interação ]()
 
-> [- Diagrama de Sequência – ]()
+> [• Diagrama de Sequência – ]()
 
-> [- Diagrama de Sequência –  ]()
+> [• Diagrama de Sequência –  ]()
 
-> [- Diagrama de Sequência –  ]()
+> [• Diagrama de Sequência –  ]()
+
+## Casos de Uso
+
+> [• CSU01 – Registro de Usuários](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU01)
+
+> [• CSU02 – ]()
+
+> [• CSU03 – ]()
+
+> [• CSU04 – ]()
+
+> [• CSU05 – ]()
+
+> [• CSU06 – ]()
+
+> [• CSU07 – ]()
+
+## Casos de Teste
+
+> • **CSU01**
+> > [ - Casos de Teste]()
+
