@@ -45,3 +45,20 @@
 > • **CSU01**
 > > [ - Casos de Teste]()
 
+> • **CSU02**
+> > [ - Casos de Teste]()
+
+> • **CSU03**
+> > [ - Casos de Teste]()
+
+> • **CSU04**
+> > [ - Casos de Teste]()
+
+> • **CSU05**
+> > [ - Casos de Teste]()
+
+> • **CSU06**
+> > [ - Casos de Teste]()
+
+> • **CSU07**
+> > [ - Casos de Teste]()
