@@ -36,7 +36,10 @@
 
 | Label do Elemento | Tipo/Tamanho | Validação dos Dados / Regra de Negócio |
 | - | - | - |
-| Username | String/15| Verificar tipo Username |
-| Senha  | String/20 | Verificar regras senha (Deve ter @, #,...). |
-| E-mail | String/20 | Verificar se o e-mail tem (@example.com). |
-| Telefone | Integer/12 | Verificar se o campo tem números ou não. |
+| Nome Playground   | String/50   | Cheque arquivado tem String ou não.                             |
+| Telefone          | Integer/50  | O cheque arquivado contém números ou outro tipo.                | 
+| Localização       | String/100  | Cheque arquivado tem valor ou não.                              |
+| Tamanho           | Integer/10  | Verifique o tipo de tamanho.                                    |
+| Horas Disponíveis | Integer/200 | Verifique se o horário disponível deve ser (dd/mm/aa) formatar. |
+| Preço por Hora    | Integer/12  | Cheque arquivado contém números ou não.                         |
+
