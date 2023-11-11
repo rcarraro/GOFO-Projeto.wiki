@@ -1,0 +1,5 @@
+# Descrição:
+O projeto se trata de um sistema de reservas para playgrounds de futebol. Atende também os jogadores e proprietários de playgrounds. Um administrador supervisiona as operações gerais do sistema e garante que nenhuma fraude ocorra. Qualquer pessoa pode se cadastrar no sistema e criar um perfil. Ele pode ver os parques infantis próximos a ele, em uma área específica ou todos eles.
+
+## Dono do playground:
+Esta é a pessoa que deseja cadastrar seu playground. Ele primeiro se cadastra no sistema e cria um perfil como qualquer usuário, com nome, ID e senha, e-mail, telefone e localização padrão. Em seguida, solicita o registo de um parque infantil e acrescenta o seu nome, a sua localização, a sua dimensão, os horários disponíveis, o preço por hora e o período de cancelamento. Um playground não está ativo até ser aprovado pelo administrador que pode verificar se a informação prestada é verdadeira.
