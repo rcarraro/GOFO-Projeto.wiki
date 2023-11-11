@@ -2,7 +2,7 @@
 
 [• Página Inicial](https://github.com/rcarraro/GOFO-Projeto/wiki/Página-Inicial)
 
-[• Catálogo de Atores]()
+[• Catálogo de Atores](https://github.com/rcarraro/GOFO-Projeto/wiki/Catálogo-de-Atores)
 
 [• Diagrama de Casos de Uso]()
 
