@@ -4,7 +4,7 @@
 
 [• Catálogo de Atores](https://github.com/rcarraro/GOFO-Projeto/wiki/Catálogo-de-Atores)
 
-[• Diagrama de Casos de Uso]()
+[• Diagrama de Casos de Uso](https://github.com/rcarraro/GOFO-Projeto/wiki/Diagrama-de-Casos-de-Uso)
 
 [• Protótipos]()
 
