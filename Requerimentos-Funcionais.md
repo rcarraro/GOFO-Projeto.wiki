@@ -34,6 +34,7 @@
 ## Requerimentos Funcionais:
 
 |                | Detalhes|
+|                |         |
 | Performance    | O processo de registro deve levar de 3 a 4ms criando o processo do time e escolhendo o time deve levar de 2.5ms a 3.2ms. |
 | Segurança      | Usaremos o Aman como um serviço externo para conectar as carteiras eletrônicas dos jogadores e dos proprietários dos playgrounds. |
 | Acessibilidade | Qualquer pessoa poderia acessar o aplicativo e se cadastrar como jogador ou proprietário de playground se atingisse os dados especificados do cadastro. |
