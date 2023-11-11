@@ -27,4 +27,12 @@
 | - | - |
 | 1. Usuário digita números no nome ou coloca em domínio de e-mail errado | 2. O sistema se recusa a salvar os dados errados.  |
 
+## Desing de Tela
+
+### Tela: Cadastro e Login #1 
+![image](https://github.com/rcarraro/GOFO-Projeto/assets/91508134/83d81273-cd1e-49e7-8540-ed2fbe960693)
+
+### Tela: Perfil do jogador e dono do playground #2
+![image](https://github.com/rcarraro/GOFO-Projeto/assets/91508134/8002053e-9b06-4420-ada8-1b044a529a6d)
+
 
