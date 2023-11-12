@@ -34,7 +34,7 @@
 
 > [• CSU03 – Cancelar Reserva](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU03)
 
-> [• CSU04 – ](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU04)
+> [• CSU04 – Reserva](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU04)
 
 > [• CSU05 – ](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU05)
 
