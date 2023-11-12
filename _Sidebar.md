@@ -40,7 +40,7 @@
 
 > [• CSU06 – Pesquisar o Playground](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU06)
 
-> [• CSU07 – ](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU07)
+> [• CSU07 – Comunicando](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU07)
 
 ## Casos de Teste
 
