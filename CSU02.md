@@ -29,7 +29,7 @@
 
 ## Desing de Tela
 
-### Tela: Adicionar playground #1 
+### Tela: Adicionar playground #3 
 ![image](https://github.com/rcarraro/GOFO-Projeto/blob/master/Gofo%20UI%20design/Add%20Playground%20Page.png)
 
 ## Dicionário dos Dados
