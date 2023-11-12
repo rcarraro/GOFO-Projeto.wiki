@@ -20,13 +20,13 @@
 
 > [• Diagrama de Classes de Interação ]()
 
-> [• Diagrama de Sequência – Cadastro](https://github.com/rcarraro/GOFO-Projeto/wiki/Sequence_1)
+> [• Diagrama de Sequência – Cadastro](https://github.com/rcarraro/GOFO-Projeto/wiki/Sequência-‐-Cadastro)
 
-> [• Diagrama de Sequência –  Criar Time](https://github.com/rcarraro/GOFO-Projeto/wiki/Sequence_2)
+> [• Diagrama de Sequência –  Criar Time](https://github.com/rcarraro/GOFO-Projeto/wiki/Sequência-‐-Criar)
 
-> [• Diagrama de Sequência –  Reservar Playground](https://github.com/rcarraro/GOFO-Projeto/wiki/Sequence_3)
+> [• Diagrama de Sequência –  Reservar Playground](https://github.com/rcarraro/GOFO-Projeto/wiki/Sequência-‐-Reservar)
 
-> [• Diagrama de Sequência –  Adicionar Playground](https://github.com/rcarraro/GOFO-Projeto/wiki/Sequence_4)
+> [• Diagrama de Sequência –  Adicionar Playground](https://github.com/rcarraro/GOFO-Projeto/wiki/Sequência-‐-Adicionar)
 
 
 ## Casos de Uso
