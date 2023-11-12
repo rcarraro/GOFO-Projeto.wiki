@@ -16,7 +16,7 @@
 | - | - |
 | 1. Digite o local.                                 | 2. O sistema salva os dados até a verificação. |
 | 3. Digite o tamanho.                               | 4. Sistema salve os dados até a verificação.   | 
-| 5. Insira os horários disponíveis.                 | 6- Sistema salve os dados até a verificação.   |
+| 5. Insira os horários disponíveis.                 | 6. Sistema salve os dados até a verificação.   |
 | 7. Insira o preço por hora.                        | 8. Sistema salva os dados até a verificação.   |
 | 9. Insira o período de cancelamento.               | 10. Sistema salve os dados até a verificação.  |
 | 11. Clique em enviar solicitação ao administrador. | 11.Sistema salva os dados e cria playground.   |
