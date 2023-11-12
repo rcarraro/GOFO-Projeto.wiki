@@ -36,7 +36,7 @@
 
 > [• CSU04 – Reserva](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU04)
 
-> [• CSU05 – ](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU05)
+> [• CSU05 – Ewallet](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU05)
 
 > [• CSU06 – ](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU06)
 
