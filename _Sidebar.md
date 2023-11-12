@@ -38,7 +38,7 @@
 
 > [• CSU05 – Ewallet](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU05)
 
-> [• CSU06 – ](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU06)
+> [• CSU06 – Pesquisar o Playground](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU06)
 
 > [• CSU07 – ](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU07)
 
