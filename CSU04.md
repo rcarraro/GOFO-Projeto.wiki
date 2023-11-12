@@ -4,9 +4,10 @@
 | Nome do Caso de Uso | Reserva |
 | Atores       | Jogador |
 | Descrição | **Como** jogador. **Gosto** de poder reservar o playground **Então** vou escolher o playground disponível e o horário livre que está gratuito no sistema e o status está disponível, e convidarei minha equipe por e-mail.|
-| Pré-Condição | Após o jogador ter se registrado. |
-| Pós Condição | O aplicativo deve cancelar a reserva e atualizar este slot para ser livre no sistema |
-| Critério de Aceitação | **Dado** que o jogador pode cancelar a página de reserva e destruí-la ou cancelar sua favorito do time. **Quando** ele pressiona o botão de cancelar a reserva. **Então** o sistema removerá a reserva e fará com que esse slot seja disponível novamente |
+| Pré-Condição | Após o jogador ter se registrado |
+| Pós Condição | O sistema confirma a reserva e o jogador entregará ao dono do playground o dinheiro por ewallet |
+| Critério de Aceitação | **Dado** que o jogador faz a reserva do playground. **Quando** o jogador escolhe o playground disponível que o encontrou no
+sistema e os horários livres e escolha quantas horas deseja, também enviou convite para seu time que jogará com ele. **Então** o aplicativo irá reservar o playground. |
 
 ## Cenários
 
@@ -14,15 +15,16 @@
 
 | Ação do Ator | Resposta do Sistema |
 | - | - |
-| 1. O jogador pede para cancelar sua reserva. | 2. O sistema permite que o jogador ou proprietário do playground para editar seu perfil. |
-| 3. O jogador ou proprietário do playground, edite sua informações. | 4. O sistema altera o perfil deles com novos dados.   | 
-| 4. Após o jogador ter mudado de perfil e aprovação do sistema. | 4. O sistema altera o status do playground para disponível.   |
+| 1. O jogador escolhe o playground disponível. | 2. O sistema verifica o playground se estiver disponível. |
+| 3. O jogador escolhe o horário livre. | 4. O sistema verifica se o playground está disponível neste horário.   | 
+| 4. O jogador convida seu time por e-mail. | 4. O sistema enviará e-mail para eles e detalhes sobre o playground e o horário.   |
 
 ### Exceção Cenário 
 
 | Ação do Ator | Resposta do Sistema |
 | - | - |
-| 1. Player pede para cancelar sua reserva.  | 2. O sistema busca se o período terminou o sistema não pode cancelar ou atualizar.  |
+| 1. O jogador escolhe playground indisponível.  | 2. O sistema se recusa a reservar o playground e oferecer outro.  |
+| 3. O jogador convidou seu time por e-mail errado.  | 4. O sistema recusou o convite porque o e-mail errado.  |
 
 ## Desing de Tela
 
