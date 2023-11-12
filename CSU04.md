@@ -6,8 +6,7 @@
 | Descrição | **Como** jogador. **Gosto** de poder reservar o playground **Então** vou escolher o playground disponível e o horário livre que está gratuito no sistema e o status está disponível, e convidarei minha equipe por e-mail.|
 | Pré-Condição | Após o jogador ter se registrado |
 | Pós Condição | O sistema confirma a reserva e o jogador entregará ao dono do playground o dinheiro por ewallet |
-| Critério de Aceitação | **Dado** que o jogador faz a reserva do playground. **Quando** o jogador escolhe o playground disponível que o encontrou no
-sistema e os horários livres e escolha quantas horas deseja, também enviou convite para seu time que jogará com ele. **Então** o aplicativo irá reservar o playground. |
+| Critério de Aceitação | **Dado** que o jogador faz a reserva do playground. **Quando** o jogador escolhe o playground disponível que o encontrou no sistema e os horários livres e escolha quantas horas deseja, também enviou convite para seu time que jogará com ele. **Então** o aplicativo irá reservar o playground. |
 
 ## Cenários
 
