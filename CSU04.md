@@ -27,7 +27,7 @@
 
 ## Desing de Tela
 
-### Tela: Cancelar reserva #4
+### Tela: Reserva de Jogador e Confirmação de Reserva #5
 ![image](https://github.com/rcarraro/GOFO-Projeto/blob/master/Gofo%20UI%20design/Cancel%20Booking%20page.png)
 
 ## Dicionário dos Dados
