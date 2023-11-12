@@ -32,7 +32,7 @@
 
 > [• CSU02 – Inscrição para o Playground](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU02)
 
-> [• CSU03 – Cancelar reserva](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU03)
+> [• CSU03 – Cancelar Reserva](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU03)
 
 > [• CSU04 – ](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU04)
 
