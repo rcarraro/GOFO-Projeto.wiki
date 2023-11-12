@@ -42,6 +42,8 @@
 
 > [• CSU07 – Comunicando](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU07)
 
+> [• CSU08 – Criar Equipe](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU08)
+
 ## Casos de Teste
 
 > • **CSU01**
