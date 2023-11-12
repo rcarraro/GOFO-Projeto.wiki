@@ -28,13 +28,16 @@
 ## Desing de Tela
 
 ### Tela: Reserva de Jogador e Confirmação de Reserva #5
-![image](https://github.com/rcarraro/GOFO-Projeto/blob/master/Gofo%20UI%20design/Cancel%20Booking%20page.png)
+![image](https://github.com/rcarraro/GOFO-Projeto/blob/master/Gofo%20UI%20design/View%20playground%20Page.png)
+
+### Tela: Solicitação de Reserva Administrativa #6
+![image](https://github.com/rcarraro/GOFO-Projeto/blob/master/Gofo%20UI%20design/Booking%20Request.png)
 
 ## Dicionário dos Dados
 
 | Label do Elemento | Tipo/Tamanho | Validação dos Dados / Regra de Negócio |
 | - | - | - |
-| Nome Playground        | String/50   | Cheque arquivado tem String ou não.                             |
-| Preço                  | Integer/50  | O cheque arquivado contém números ou outro tipo.                | 
-| Período de Cancelamento| Boolean/100 | Cheque arquivado tem valor ou não.                              |
-| Dia da Reserva         | Integer/10  | Verifique o tipo de tamanho.                                    |
+| Nome                     | String/50   | Cheque arquivado tem String ou não.                             |
+| Telefone do Proprietário | Integer/50  | O cheque arquivado contém números ou outro tipo.                | 
+| Preço por Hora           | Integer/100 | Cheque arquivado tem valor ou não.                              |
+| Slots Disponíveis        | Integer/100 | Verifique o tipo.                                               |
