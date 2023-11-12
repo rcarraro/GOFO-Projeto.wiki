@@ -70,3 +70,5 @@
 > • **CSU07**
 > > [ - Casos de Teste](https://github.com/rcarraro/GOFO-Projeto/wiki/Caso-de-Teste-‐-CSU07)
 
+> • **CSU08**
+> > [ - Casos de Teste](https://github.com/rcarraro/GOFO-Projeto/wiki/Caso-de-Teste-‐-CSU08)
