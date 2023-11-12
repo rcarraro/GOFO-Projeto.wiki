@@ -1,1 +1,1 @@
-Sequence_2
+![](https://github.com/rcarraro/GOFO-Projeto/blob/master/GOFO%20Sequence%20Diagram/Create%20Team/CreateTeamSequenceDiagram1.jpg)
