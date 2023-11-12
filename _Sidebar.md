@@ -20,11 +20,14 @@
 
 > [• Diagrama de Classes de Interação ]()
 
-> [• Diagrama de Sequência – ]()
+> [• Diagrama de Sequência – Cadastro]()
 
-> [• Diagrama de Sequência –  ]()
+> [• Diagrama de Sequência –  Criar Time]()
 
-> [• Diagrama de Sequência –  ]()
+> [• Diagrama de Sequência –  Reservar Playground]()
+
+> [• Diagrama de Sequência –  Adicionar Playground]()
+
 
 ## Casos de Uso
 
