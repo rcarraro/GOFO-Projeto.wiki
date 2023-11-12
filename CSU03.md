@@ -1,7 +1,7 @@
 |               | Caso de Uso   |
 | ------------- | ------------- |
 | ID do Caso de Uso | CSU03 |
-| Nome do Caso de Uso | Inscrição para o Playground |
+| Nome do Caso de Uso | Cancelar Reserva |
 | Atores       | Dono do Playground |
 | Descrição | **Como** proprietário de um playground. **Gosto** de poder inserir as informações do meu playground para adicioná-lo no aplicativo. **Então** adicionarei informações do meu playground como nome, localização, tamanho, horários disponíveis, preço por hora e período de cancelamento.|
 | Pré-Condição | Informação do usuário para registar no sistema |
