@@ -2,11 +2,11 @@
 | ------------- | ------------- |
 | ID do Caso de Uso | CSU03 |
 | Nome do Caso de Uso | Cancelar Reserva |
-| Atores       | Dono do Playground |
-| Descrição | **Como** proprietário de um playground. **Gosto** de poder inserir as informações do meu playground para adicioná-lo no aplicativo. **Então** adicionarei informações do meu playground como nome, localização, tamanho, horários disponíveis, preço por hora e período de cancelamento.|
-| Pré-Condição | Informação do usuário para registar no sistema |
-| Pós Condição | Página de informações do Playground |
-| Critério de Aceitação | **Dado** o proprietário do playground na página de criação do playground. **Quando** ele preenche o “local” e “horários disponíveis” e “preço por hora” e outros campos e clica no botão Enviar solicitação ao administrador. **Em seguida**, o sistema enviará uma solicitação ao administrador e criará um playground |
+| Atores       | Jogador |
+| Descrição | **Como** jogador. **Gosto** de poder cancelar a reserva do playground. **Então** vou pedir para cancelar a reserva do playground, mas devo estar dentro do prazo do período de cancelamento.|
+| Pré-Condição | O playground de reserva de jogadores no sistema |
+| Pós Condição | O aplicativo deve cancelar a reserva e atualizar este slot para ser livre no sistema |
+| Critério de Aceitação | **Dado** que o jogador pode cancelar a página de reserva e destruí-la ou cancelar sua favorito do time. **Quando** ele pressiona o botão de cancelar a reserva. **Então** o sistema removerá a reserva e fará com que esse slot seja disponível novamente |
 
 ## Cenários
 
@@ -14,9 +14,11 @@
 
 | Ação do Ator | Resposta do Sistema |
 | - | - |
-| 1. Digite o local.                                 | 2. O sistema salva os dados até a verificação. |
-| 3. Digite o tamanho.                               | 4. Sistema salve os dados até a verificação.   | 
-| 5. Insira os horários disponíveis.                 | 6- Sistema salve os dados até a verificação.   |
+| 1. O jogador pede para cancelar sua reserva. | 2. O sistema permite que o jogador ou proprietário do playground para editar seu perfil. |
+| 3. O jogador ou proprietário do playground, edite sua informações. | 4. O sistema altera o perfil deles com novos
+dados.   | 
+| 4. após o jogador ter mudado de perfil e aprovação do sistema. | 4. O sistema altera o status do playground
+para disponível.   |
 | 7. Insira o preço por hora.                        | 8. Sistema salva os dados até a verificação.   |
 | 9. Insira o período de cancelamento.               | 10. Sistema salve os dados até a verificação.  |
 | 11. Clique em enviar solicitação ao administrador. | 11.Sistema salva os dados e cria playground.   |
