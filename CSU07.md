@@ -5,8 +5,7 @@
 | Atores       | Jogador |
 | Descrição | **Como** jogador. **Gosto** de poder explicar os problemas que enfrentei. **Então eu uso a página de relatórios para fazer relatórios para o playground.**|
 | Pré-Condição | O jogador deve estar cadastrado no sistema para fazer denúncia |
-| Pós Condição | O aplicativo permite que o jogador descreva seu problema ao reservar playground ou ele reservou playground e enfrentou problemas com
-proprietário do playground |
+| Pós Condição | O aplicativo permite que o jogador descreva seu problema ao reservar playground ou ele reservou playground e enfrentou problemas com proprietário do playground |
 | Critério de Aceitação | **Dado** que o jogador pode fazer um relatório descrever os problemas que ele enfrentou. **Quando** ele reservou o playground ou reservou o playground e enfrentou problemas com o proprietário do playground. **Em seguida**, ele faz um relatório e envia-o ao administrador do aplicativo para resolva esses problemas e administrador, se ele não tiver nenhuma solução, ele pode excluir este playground ou ele resolve o problema, o administrador pode reativar isso playground. |
 
 ## Cenários
