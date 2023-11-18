@@ -24,7 +24,7 @@ proprietário do playground |
 | Ação do Ator | Resposta do Sistema |
 | - | - |
 | 1. Jogador insere seu problema.  | 2. Sistema envia seu relatório para o administrador.  |
-|  | 3. O administrador não consegue resolver o problema, então o sistema envia mensagem para o problema do jogador não foi resolvida e oadministrador pode excluir este playground.  |
+|  | 3. O administrador não consegue resolver o problema, então o sistema envia mensagem para o problema do jogador não foi resolvida e o administrador pode excluir este playground.  |
 
 ## Desing de Tela
 
