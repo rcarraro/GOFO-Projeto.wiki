@@ -15,7 +15,7 @@
 |-|-|
 | Contador: | 001 |
 | Criticidade: | Alta |
-| Localização: | Tela "Cancel Booking" |
+| Localização: | |
 | Objetos de Teste: | Operações referentes ao cancelamento de uma reserva. |
 | Casos de Teste: | Testar o cancelamento de uma reserva dentro do prazo de cancelamento. |
 | Pré-Condição: | Possuir uma reserva dentro do prazo de cancelamento válido. |
@@ -26,7 +26,7 @@
 |-|-|
 | Contador: | 002 |
 | Criticidade: | Alta |
-| Localização: | Tela "Cancel Booking" |
+| Localização: |  |
 | Objetos de Teste: | Operações referentes ao cancelamento de uma reserva. |
 | Casos de Teste: | Testar o cancelamento de uma reserva fora do prazo de cancelamento. |
 | Pré-Condição: | Possuir uma reserva fora do prazo de cancelamento válido. |
