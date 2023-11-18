@@ -1,6 +1,3 @@
-Caso de Teste - CSU01
-
-
 | | | |
 |-|-|-|
 | Cenário 1 | Fluxo Principal |  |
