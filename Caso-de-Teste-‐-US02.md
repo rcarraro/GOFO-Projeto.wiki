@@ -15,7 +15,7 @@
 |-|-|
 | Contador: | 001 |
 | Criticidade: | Alta |
-| Localização: | Tela "Add Playground" |
+| Localização: |  |
 | Objetos de Teste: | Operações referentes a adição de um playground. |
 | Casos de Teste: | Testar a criação de um playground |
 | Pré-Condição: | - |
@@ -26,7 +26,7 @@
 |-|-|
 | Contador: | 002 |
 | Criticidade: | Média |
-| Localização: | Tela "Add Playground" |
+| Localização: |  |
 | Objetos de Teste: | Operações referentes a adição de um playground. |
 | Casos de Teste: | Testes a criação de um playgrpund com campos vazios. |
 | Pré-Condição: | - |
