@@ -5,14 +5,14 @@
 
 | Id Classe   | Nome Classe        | Descrição e Responsabilidade |
 | ----------- | ------------------ | ---------------------------- |
-| 1           | UserAccount        | Uma classe abstrata (generalização) que contém as propriedades comuns entre um Jogador e um Proprietário do Playground |
-| 2           | Player             | Uma classe que herda UserAccount, permite ao jogador reservar playgrounds e realizar funcionalidades do jogador. |
-| 3           | PlaygroundOwner    | Uma classe que herda UserAccount, permite ao proprietário adicionar (possuir) playgrounds e controlá-los e fazer mais funcionalidades. |
-| 4           | Playground         | Uma classe que contém os atributos e operações que são feitas em um Playground e é propriedade de um PlaygroundOwner. |
-| 5           | PlayGroundSchedule | Cada aula deve ter a classe PlayGroundSchedule, ela salva todo o tempo de reserva do playground todos os dias e exibirá todos os horários e usará para outras funcionalidades como setschedule e displayFreeSlots e permitirá ao proprietário atualize os slots do playground se ele quiser. |
-| 6           | eWallet            | Classe que tem a responsabilidade de controlar as operações financeiras do sistema, podendo ser conectada a um método externo como o Fawry, sendo que qualquer usuário deve possuir uma eWallet. |
-| 7           | Administrator      | Uma classe que pode realizar operações especiais relativas a playgrounds, como excluir ou suspender um playground e visualizar todas as reclamações e realizar outras funcionalidades. 
-| 8           | SystemUI           | Uma classe de limite para permitir que os usuários se inscrevam e façam login no sistema, |
-| 9           | PlayerUI           | Uma classe de limite para permitir que os jogadores interajam com o sistema, reservem playgrounds, etc. |
-| 10          | PlaygroundOwnerUI  | Uma classe de limite para permitir que os proprietários interajam com o sistema, adicionem playgrounds, revisem suas reservas atuais, etc. |
-| 11          | AdminUI            | Uma classe de limite para permitir que administradores controlem playgrounds, como ativar, suspender ou excluir um playground |
+| 1           | UserAccount        | An abstract class (generalization) that holds the common properties between a Player and a Playground Owner |
+| 2           | Player             | A class that inherits UserAccount, It allows player to book playgrounds and do player functionalities. |
+| 3           | PlaygroundOwner    | A class that inherits UserAccount, It allows an owner to add (own) playgrounds and control them and do more functionalities. |
+| 4           | Playground         | A class that hold the attributes and operations that are done on a Playground, and it is owner by a PlaygroundOwner |
+| 5           | PlayGroundSchedule | Every class should has PlayGroundSchedule class, It save all playground booking time in every day and it will display all time slots and use for another functionalities like setschedule and displayFreeSlots and it allow to owner to update playground slotsif he want. |
+| 6           | eWallet            | A class that has the responsibility of controlling financial operations in the system, and can be connected to an outside method like Fawry, and any User must have one eWallet. |
+| 7           | Administrator      | A class that can do special operations concerning playgrounds such as delete or suspend a playground and view all complaints and do another functionalities. | 
+| 8           | SystemUI           | A boundary class for enabling users to sign up and login to the system |
+| 9           | PlayerUI           | A boundary class for enabling players to interact with the system, book playgrounds, etc. |
+| 10          | PlaygroundOwnerUI  | A boundary class for enabling owners to interact with the system, add playgrounds, review their current bookings, etc. |
+| 11          | AdminUI            | A boundary class for enabling admins to control playgrounds, like activating, suspending or deleting a playground |
