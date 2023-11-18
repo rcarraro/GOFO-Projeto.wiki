@@ -18,8 +18,6 @@
 
 > [• Diagrama de Classes Principal ](https://github.com/rcarraro/GOFO-Projeto/wiki/Diagrama-de-Classe)
 
-> [• Diagrama de Classes de Interação ]()
-
 > [• Diagrama de Sequência – Cadastro](https://github.com/rcarraro/GOFO-Projeto/wiki/Sequência-‐-Cadastro)
 
 > [• Diagrama de Sequência –  Criar Time](https://github.com/rcarraro/GOFO-Projeto/wiki/Sequência-‐-Criar)
