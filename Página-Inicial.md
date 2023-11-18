@@ -1,2 +1,2 @@
 # Descrição:
-O projeto se trata de um sistema de reservas para playgrounds de futebol. Atende também os jogadores e proprietários de playgrounds. Um administrador supervisiona as operações gerais do sistema e garante que nenhuma fraude ocorra. Qualquer pessoa pode se cadastrar no sistema e criar um perfil. Ele pode ver os parques infantis próximos a ele, em uma área específica ou todos eles.
+Our system is a booking system for football playgrounds. It serves the players and playground owners as well. An administrator oversees the overall operations of the system and ensures that no fraud takes place. Anyone can register himself on the system and create a profile. He can see the playgrounds near to him or in a specific area or all of them.
