@@ -47,26 +47,26 @@
 
 ## Casos de Teste
 
-> • **CSU01**
+> • **US01**
 > > [ - Casos de Teste](https://github.com/rcarraro/GOFO-Projeto/wiki/Caso-de-Teste-‐-CSU01)
 
-> • **CSU02**
+> • **US02**
 > > [ - Casos de Teste](https://github.com/rcarraro/GOFO-Projeto/wiki/Caso-de-Teste-‐-CSU02)
 
-> • **CSU03**
+> • **US03**
 > > [ - Casos de Teste](https://github.com/rcarraro/GOFO-Projeto/wiki/Caso-de-Teste-‐-CSU03)
 
-> • **CSU04**
+> • **US04**
 > > [ - Casos de Teste](https://github.com/rcarraro/GOFO-Projeto/wiki/Caso-de-Teste-‐-CSU04)
 
-> • **CSU05**
+> • **US05**
 > > [ - Casos de Teste](https://github.com/rcarraro/GOFO-Projeto/wiki/Caso-de-Teste-‐-CSU05)
 
-> • **CSU06**
+> • **US06**
 > > [ - Casos de Teste](https://github.com/rcarraro/GOFO-Projeto/wiki/Caso-de-Teste-‐-CSU06)
 
-> • **CSU07**
+> • **US07**
 > > [ - Casos de Teste](https://github.com/rcarraro/GOFO-Projeto/wiki/Caso-de-Teste-‐-CSU07)
 
-> • **CSU08**
+> • **US08**
 > > [ - Casos de Teste](https://github.com/rcarraro/GOFO-Projeto/wiki/Caso-de-Teste-‐-CSU08)
