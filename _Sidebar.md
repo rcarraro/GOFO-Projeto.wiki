@@ -29,21 +29,21 @@
 
 ## Casos de Uso
 
-> [• US01 – Registration for the users](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU01)
+> [• US01 – Registration for the users](https://github.com/rcarraro/GOFO-Projeto/wiki/US01)
 
-> [• US02 – Registration for the playground](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU02)
+> [• US02 – Registration for the playground](https://github.com/rcarraro/GOFO-Projeto/wiki/US02)
 
-> [• US03 – Cancel booking](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU03)
+> [• US03 – Cancel booking](https://github.com/rcarraro/GOFO-Projeto/wiki/US03)
 
-> [• US04 –  Booking](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU04)
+> [• US04 –  Booking](https://github.com/rcarraro/GOFO-Projeto/wiki/US04)
 
-> [• US05 – Ewallet](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU05)
+> [• US05 – Ewallet](https://github.com/rcarraro/GOFO-Projeto/wiki/US05)
 
-> [• US06 – Search For Playground](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU06)
+> [• US06 – Search For Playground](https://github.com/rcarraro/GOFO-Projeto/wiki/US06)
 
-> [• US07 – Reporting](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU07)
+> [• US07 – Reporting](https://github.com/rcarraro/GOFO-Projeto/wiki/US07)
 
-> [• US08 – Create Team](https://github.com/rcarraro/GOFO-Projeto/wiki/CSU08)
+> [• US08 – Create Team](https://github.com/rcarraro/GOFO-Projeto/wiki/US08)
 
 ## Casos de Teste
 
