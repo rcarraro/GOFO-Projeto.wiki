@@ -69,4 +69,4 @@
 > > [ - Casos de Teste](https://github.com/rcarraro/GOFO-Projeto/wiki/Caso-de-Teste-‐-US07)
 
 > • **US08**
-> > [ - Casos de Teste](https://github.com/rcarraro/GOFO-Projeto/wiki/Caso-de-Teste-‐-USU08)
+> > [ - Casos de Teste](https://github.com/rcarraro/GOFO-Projeto/wiki/Caso-de-Teste-‐-US08)
