@@ -13,3 +13,13 @@ Caso de Teste - CSU01
 | Ação | Cenário 1 | Cenário 2 |
 |-|-|-|
 | Notificar qual o input fornecido que está errado | N | S |
+
+| | |
+|-|-|
+| Contador: | 001|
+| Criticidade: | Alta |
+| Localização: | |
+| Objetos de Teste: | |
+| Casos de Teste: | |
+| | |
+
