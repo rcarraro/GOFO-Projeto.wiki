@@ -14,21 +14,32 @@
 | | |
 |-|-|
 | Contador: | 001 |
-| Criticidade: | |
+| Criticidade: | Alta |
 | Localização: | |
-| Objetos de Teste: | |
-| Casos de Teste: | |
+| Objetos de Teste: | Operações referentes à reserva do playground |
+| Casos de Teste: | Testar o funcionamento para reservar um playground disponível. |
 | Pré-Condição: | - |
-| Procedimento: | 1. Entrar na tela "Cancel Booking" da reserva desejada > 2. Clique em "Cancel Booking". > 3. Edite as informações desejadas.|
-| Resultado Esperado: | 1. O sistema permite a edição das informações caso esteja dentro do período de cancelamento. > 2. O sistema altera as informações com os novos dados. > 3. O sistema muda o status do playground para "available". |
+| Procedimento: | 1. Entrar na tela "View Playground" disponível > 2. Escolher o tempo livre desejado. > 3. Convidar seu time por e-mail.|
+| Resultado Esperado: | 1. O sistema vai verificar se o playground ainda está disponível no tempo escolhido. > 2. O sistema vai enviar um e-mail para eles com os detalhes do playground e do tempo escolhido.  |
 
 | | |
 |-|-|
 | Contador: | 002 |
-| Criticidade: | |
+| Criticidade: | Alta |
 | Localização: | |
-| Objetos de Teste: | |
-| Casos de Teste: | |
+| Objetos de Teste: | Operações referentes à reserva do playground |
+| Casos de Teste: | Testar o funcionamento para reservar um playground indisponível. |
 | Pré-Condição: | - |
-| Procedimento: | 1. Entrar na tela "Cancel Booking" da reserva desejada > 2. Clique em "Cancel Booking". |
-| Resultado Esperado: | 1. O sistema irá validar se o período de cancelamento ainda é válido. > 2. O sistema não consegue cancelar nem atualizar. |
+| Procedimento: | 1. Entrar na tela "View Playground" indisponível |
+| Resultado Esperado: | 1. O sistema irá se recusar a reservar o playground e irá oferecer outro. |
+
+| | |
+|-|-|
+| Contador: | 001 |
+| Criticidade: | Alta |
+| Localização: | |
+| Objetos de Teste: | Operações referentes à reserva do playground |
+| Casos de Teste: | Testar o funcionamento para reservar um playground disponível, porém com e-mails errados.. |
+| Pré-Condição: | - |
+| Procedimento: | 1. Entrar na tela "View Playground" disponível > 2. Escolher o tempo livre desejado. > 3. Convidar seu time pelos e-mail errados.|
+| Resultado Esperado: | 1. O sistema vai verificar se o playground ainda está disponível no tempo escolhido. > 2. O sistema se recusa a enviar o e-mail por eles estarem errados. |
