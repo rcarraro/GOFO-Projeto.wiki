@@ -35,7 +35,7 @@
 
 | | |
 |-|-|
-| Contador: | 001 |
+| Contador: | 003 |
 | Criticidade: | Alta |
 | Localização: | |
 | Objetos de Teste: | Operações referentes à reserva do playground |
