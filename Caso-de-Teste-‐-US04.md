@@ -1,15 +1,18 @@
-| | | |
-|-|-|-|
-| Cenário 1 | Fluxo Principal |  |
-| Cenário 2 | Fluxo Principal | Fluxo de Exceção |
+| | | | |
+|-|-|-|-|
+| Cenário 1 | Fluxo Principal |  |  |
+| Cenário 2 | Fluxo Principal | Fluxo de Exceção |  |
+| Cenário 3 | Fluxo Principal | Fluxo de Exceção | Fluxo de Exceção |
 
-| Decisão | Cenário 1 | Cenário 2 |
-|-|-|-|
-| Input errado | N | S |
+| Decisão | Cenário 1 | Cenário 2 | Cenário 3 |
+|-|-|-|-|
+| Playground indisponível | N | S | N |
+| E-mails errados | N | N | S |
 
-| Ação | Cenário 1 | Cenário 2 |
-|-|-|-|
-| Notificar qual o input fornecido que está errado | N | S |
+| Ação | Cenário 1 | Cenário 2 | Cenário 3 |
+|-|-|-|-|
+| Impedimento de reseverva e recomendação de outro | N | S | N |
+| Não envio dos emails | N | N | S |
 
 | | |
 |-|-|
