@@ -12,7 +12,7 @@
 | Ação | Cenário 1 | Cenário 2 |
 |-|-|-|
 | Notificar qual o input fornecido que está errado | N | S | N |
-| Notificar que p dinheiro é insuficiente | N | N | S|
+| Notificar que o dinheiro é insuficiente | N | N | S|
 
 | | |
 |-|-|
