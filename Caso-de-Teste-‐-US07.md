@@ -5,30 +5,30 @@
 
 | Decisão | Cenário 1 | Cenário 2 |
 |-|-|-|
-| Input errado | N | S |
+| Admin não consegue resolver o problema | N | S |
 
 | Ação | Cenário 1 | Cenário 2 |
 |-|-|-|
-| Notificar qual o input fornecido que está errado | N | S |
+| Notificar que o problema não foi resolvido e deletar o playground | N | S |
 
 | | |
 |-|-|
 | Contador: | 001 |
-| Criticidade: | |
+| Criticidade: | Baixa |
 | Localização: | |
-| Objetos de Teste: | |
-| Casos de Teste: | |
+| Objetos de Teste: | Operações referentes a reportar problemas. |
+| Casos de Teste: | Reportar um problema que seja resolvível |
 | Pré-Condição: | - |
-| Procedimento: | 1. Entrar na tela "Cancel Booking" da reserva desejada > 2. Clique em "Cancel Booking". > 3. Edite as informações desejadas.|
-| Resultado Esperado: | 1. O sistema permite a edição das informações caso esteja dentro do período de cancelamento. > 2. O sistema altera as informações com os novos dados. > 3. O sistema muda o status do playground para "available". |
+| Procedimento: | 1. Entrar na tela "Playground Reporting" > 2. Clique no "Enter Your Problem Here". > 3. Digite o problema. > 4.Envie o problema.|
+| Resultado Esperado: | 1. O sistema vê o problema. > 2. O sistema envia o problema para o admin. > 3. O admin resolve o problema > 4. O sistema re-ativa o playground e avisa o usuário. |
 
 | | |
 |-|-|
 | Contador: | 002 |
-| Criticidade: | |
+| Criticidade: | Baixa |
 | Localização: | |
-| Objetos de Teste: | |
-| Casos de Teste: | |
+| Objetos de Teste: | Operações referentes a reportar problemas.  |
+| Casos de Teste: | Reportar um problema que não seja resolvível |
 | Pré-Condição: | - |
-| Procedimento: | 1. Entrar na tela "Cancel Booking" da reserva desejada > 2. Clique em "Cancel Booking". |
-| Resultado Esperado: | 1. O sistema irá validar se o período de cancelamento ainda é válido. > 2. O sistema não consegue cancelar nem atualizar. |
+| Procedimento: | 1. Entrar na tela "Playground Reporting" > 2. Clique no "Enter Your Problem Here". > 3. Digite o problema. > 4.Envie o problema.|
+| Resultado Esperado: | 1. O sistema vê o problema. > 2. O sistema envia o problema para o admin. > 3. O admin resolve o problema > 4. O sistema deleta o playground e avisa o usuário. |
