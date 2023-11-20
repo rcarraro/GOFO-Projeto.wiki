@@ -5,30 +5,19 @@
 
 | Decisão | Cenário 1 | Cenário 2 |
 |-|-|-|
-| Input errado | N | S |
+| Sistema não responde o replay | N | S |
 
 | Ação | Cenário 1 | Cenário 2 |
 |-|-|-|
-| Notificar qual o input fornecido que está errado | N | S |
+| Sistema não manda replay do email para o lider | N | S |
 
 | | |
 |-|-|
 | Contador: | 001 |
-| Criticidade: | |
+| Criticidade: | Média |
 | Localização: | |
-| Objetos de Teste: | |
-| Casos de Teste: | |
+| Objetos de Teste: | Operações referentes a criação de times. |
+| Casos de Teste: | Adicionar um player ao time |
 | Pré-Condição: | - |
-| Procedimento: | 1. Entrar na tela "Cancel Booking" da reserva desejada > 2. Clique em "Cancel Booking". > 3. Edite as informações desejadas.|
-| Resultado Esperado: | 1. O sistema permite a edição das informações caso esteja dentro do período de cancelamento. > 2. O sistema altera as informações com os novos dados. > 3. O sistema muda o status do playground para "available". |
-
-| | |
-|-|-|
-| Contador: | 002 |
-| Criticidade: | |
-| Localização: | |
-| Objetos de Teste: | |
-| Casos de Teste: | |
-| Pré-Condição: | - |
-| Procedimento: | 1. Entrar na tela "Cancel Booking" da reserva desejada > 2. Clique em "Cancel Booking". |
-| Resultado Esperado: | 1. O sistema irá validar se o período de cancelamento ainda é válido. > 2. O sistema não consegue cancelar nem atualizar. |
+| Procedimento: | 1. Entrar na tela "Manage Team" > 2. Adicionar um player ao time.|
+| Resultado Esperado: | 1. O sistema envia email ao player. > 2. O sistema adiciona o player ao time. > 3. O sistema envia e-mail ao lider do time. |
