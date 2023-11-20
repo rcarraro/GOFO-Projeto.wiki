@@ -17,21 +17,32 @@
 | | |
 |-|-|
 | Contador: | 001 |
-| Criticidade: | |
+| Criticidade: | Alta |
 | Localização: | |
-| Objetos de Teste: | |
-| Casos de Teste: | |
-| Pré-Condição: | - |
-| Procedimento: | 1. Entrar na tela "Cancel Booking" da reserva desejada > 2. Clique em "Cancel Booking". > 3. Edite as informações desejadas.|
-| Resultado Esperado: | 1. O sistema permite a edição das informações caso esteja dentro do período de cancelamento. > 2. O sistema altera as informações com os novos dados. > 3. O sistema muda o status do playground para "available". |
+| Objetos de Teste: | Operações referentes a pagamento de um playground. |
+| Casos de Teste: | Pagar o playground |
+| Pré-Condição: | Ser registrado no aplicativo e ter um campo reservado |
+| Procedimento: | 1. Fazer login > 2. Adicionar dinheiro para pagar o campo.|
+| Resultado Esperado: | 1. O sistema aceita os dados e entra na tela do ewallet. > 2. Após adicionar o dinheiro, o sitema envia o dinheiro ao dono do campo. |
 
 | | |
 |-|-|
 | Contador: | 002 |
-| Criticidade: | |
+| Criticidade: | Alta |
 | Localização: | |
-| Objetos de Teste: | |
-| Casos de Teste: | |
-| Pré-Condição: | - |
-| Procedimento: | 1. Entrar na tela "Cancel Booking" da reserva desejada > 2. Clique em "Cancel Booking". |
-| Resultado Esperado: | 1. O sistema irá validar se o período de cancelamento ainda é válido. > 2. O sistema não consegue cancelar nem atualizar. |
+| Objetos de Teste: | Operações referentes a pagamento de um playground. |
+| Casos de Teste: | Tentar entrar com id invalido |
+| Pré-Condição: | |
+| Procedimento: | 1. Escrever o Id invalido .|
+| Resultado Esperado: | 1. O sistema enviará um aviso, mandando escrever id e senha novamente. |
+
+| | |
+|-|-|
+| Contador: | 003 |
+| Criticidade: | Alta |
+| Localização: | |
+| Objetos de Teste: | Operações referentes a pagamento de um playground. |
+| Casos de Teste: | Tentar pagar sem dinheiro suficiente |
+| Pré-Condição: | |
+| Procedimento: | 1. Fazer login > 2. Adicionar dinheiro para pagar o campo.|
+| Resultado Esperado: | 1. O sistema aceita os dados e entra na tela do ewallet. > 2. Após adicionar o dinheiro, o sistema recusa o dinheiro e pergunta se o usuário tem o dinheiro suficiente |
