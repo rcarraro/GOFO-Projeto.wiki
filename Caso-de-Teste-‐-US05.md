@@ -2,14 +2,17 @@
 |-|-|-|
 | Cenário 1 | Fluxo Principal |  |
 | Cenário 2 | Fluxo Principal | Fluxo de Exceção |
+| Cenário 3 | Fluxo Principal | Fluxo de Exceção |
 
 | Decisão | Cenário 1 | Cenário 2 |
 |-|-|-|
-| Input errado | N | S |
+| Input errado | N | S | N |
+| Dinheiro insuficiente | N | N | S |
 
 | Ação | Cenário 1 | Cenário 2 |
 |-|-|-|
-| Notificar qual o input fornecido que está errado | N | S |
+| Notificar qual o input fornecido que está errado | N | S | N |
+| Notificar que p dinheiro é insuficiente | N | N | S|
 
 | | |
 |-|-|
