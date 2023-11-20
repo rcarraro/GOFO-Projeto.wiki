@@ -4,7 +4,7 @@
 | Cenário 2 | Fluxo Principal | Fluxo de Exceção |
 | Cenário 3 | Fluxo Principal | Fluxo de Exceção |
 
-| Decisão | Cenário 1 | Cenário 2 |
+| Decisão | Cenário 1 | Cenário 2 | Cenário 3 |
 |-|-|-|
 | Input errado | N | S | N |
 | Dinheiro insuficiente | N | N | S |
