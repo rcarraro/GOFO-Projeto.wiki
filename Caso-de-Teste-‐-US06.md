@@ -5,7 +5,7 @@
 
 | Decisão | Cenário 1 | Cenário 2 |
 |-|-|-|
-| Sem playgrounds | N | S |
+| Sem playgrounds perto | N | S |
 
 | Ação | Cenário 1 | Cenário 2 |
 |-|-|-|
@@ -14,21 +14,22 @@
 | | |
 |-|-|
 | Contador: | 001 |
-| Criticidade: | |
+| Criticidade: | Média |
 | Localização: | |
-| Objetos de Teste: | |
-| Casos de Teste: | |
+| Objetos de Teste: | Operações referentes a busca de playground. |
+| Casos de Teste: | Buscar playgrounds próximos |
 | Pré-Condição: | - |
-| Procedimento: | 1. Entrar na tela "Cancel Booking" da reserva desejada > 2. Clique em "Cancel Booking". > 3. Edite as informações desejadas.|
-| Resultado Esperado: | 1. O sistema permite a edição das informações caso esteja dentro do período de cancelamento. > 2. O sistema altera as informações com os novos dados. > 3. O sistema muda o status do playground para "available". |
+| Procedimento: | 1. Entrar na tela "View Playground"  >  2. Digitar o playground na busca.|
+| Resultado Esperado: | 1. O sistema mostra os playground próximos referente a busca.  |
 
 | | |
 |-|-|
 | Contador: | 002 |
-| Criticidade: | |
+| Criticidade: | Média |
 | Localização: | |
-| Objetos de Teste: | |
-| Casos de Teste: | |
+| Objetos de Teste: | Operações referentes a busca de playground. |
+| Casos de Teste: | Buscar playgrounds caso não haja playground próximos |
 | Pré-Condição: | - |
-| Procedimento: | 1. Entrar na tela "Cancel Booking" da reserva desejada > 2. Clique em "Cancel Booking". |
-| Resultado Esperado: | 1. O sistema irá validar se o período de cancelamento ainda é válido. > 2. O sistema não consegue cancelar nem atualizar. |
+| Procedimento: | 1. Entrar na tela "View Playground"  >  2. Digitar o playground na busca.|
+| Resultado Esperado: | 1. O sistema percebe que não tem playgrounds próximos referente  a busca > 3.O sistema envia todos os playgrounds para o usuário. |  |
+
