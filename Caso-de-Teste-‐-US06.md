@@ -5,11 +5,11 @@
 
 | Decisão | Cenário 1 | Cenário 2 |
 |-|-|-|
-| Input errado | N | S |
+| Sem playgrounds | N | S |
 
 | Ação | Cenário 1 | Cenário 2 |
 |-|-|-|
-| Notificar qual o input fornecido que está errado | N | S |
+| Notificar todos playgrounds do banco de dados | N | S |
 
 | | |
 |-|-|
