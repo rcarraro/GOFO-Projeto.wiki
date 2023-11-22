@@ -12,7 +12,7 @@
 | Password | válido | inválido | válido |
 | Money | suficiente | suficiente | insuficiente |
 | Tecla | Transfer Money | Transfer Money | Transfer Money |
-| Pós Condição | Mensagem de sucesso | Error: "ID" não encontrado e "Password" inválida | ERROR: Dinheiro não é suficiente |
+| Pós Condição | Mensagem de sucesso | Error: "ID" inválido e "Password" inválida | ERROR: Dinheiro não é suficiente |
 
 ## Tabela de Ação
 | Ação | Cenário 1 | Cenário 2 | Cenário 3 |
