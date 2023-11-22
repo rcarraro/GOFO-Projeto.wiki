@@ -1,19 +1,23 @@
+## Tabela de Cenário
 | | | | |
 |-|-|-|-|
 | Cenário 1 | Fluxo Principal |  |  |
 | Cenário 2 | Fluxo Principal | Fluxo de Exceção |  |
 | Cenário 3 | Fluxo Principal | Fluxo de Exceção | Fluxo de Exceção |
 
+## Tabela de Decisão
 | Decisão | Cenário 1 | Cenário 2 | Cenário 3 |
 |-|-|-|-|
 | Playground indisponível | N | S | N |
 | E-mails errados | N | N | S |
 
+## Tabela de Ação
 | Ação | Cenário 1 | Cenário 2 | Cenário 3 |
 |-|-|-|-|
 | Impedimento de reserva e recomendação de outro | N | S | N |
 | Não envio dos emails | N | N | S |
 
+## Fluxo de Teste
 | | |
 |-|-|
 | Contador: | 001 |
