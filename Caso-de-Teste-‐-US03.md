@@ -1,16 +1,24 @@
+## Tabela de Cenário
 | | | |
 |-|-|-|
 | Cenário 1 | Fluxo Principal |  |
 | Cenário 2 | Fluxo Principal | Fluxo de Exceção |
 
-| Decisão | Cenário 1 | Cenário 2 |
-|-|-|-|
-| Fora do período de cancelamento | N | S |
+## Tabela de Decisão
+| ID | 1 | 2 |
+| - | - | - |
+| Playground Name | válido | válido |
+| Cancellation Period | válido | inválido |
+| Booking Day | válido | válido |
+| Tecla | Cancel Booking | Cancel Booking |
+| Pós Condição | Cancela a reserva e atualiza o playground para "available" | ERROR: "The cancellation period has been expired" |
 
+## Tabela de Ação
 | Ação | Cenário 1 | Cenário 2 |
 |-|-|-|
 | Não permitir o cancelamento quando fora do período | N | S |
 
+## Fluxo de Teste
 | | |
 |-|-|
 | Contador: | 001 |
