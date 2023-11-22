@@ -13,8 +13,9 @@
 | Price per Hour | válido | inválido |
 | Cancellation period | válido | inválido |
 | Tecla | Submit request to admin | Submit request to admin |
-| Pós Condição | Página perfil do usuário | ERROR: dados inválidos |
+| Pós Condição | Página de informação do playground | ERROR: dados inválidos |
 
+## Tabela de Ação
 | Ação | Cenário 1 | Cenário 2 |
 |-|-|-|
 | Notificar qual campo não foi preenchido | N | S |
