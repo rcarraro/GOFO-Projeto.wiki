@@ -13,7 +13,7 @@
 | Phone Number | válido | válido  |
 | Location | válido | válido |
 | Tecla | Submit | Submit |
-| Pós Condição | Página perfil do usuário | ERROR: dados |
+| Pós Condição | Página perfil do usuário | ERROR: dados inválidos |
 
 ## Fluxo de Teste
 
