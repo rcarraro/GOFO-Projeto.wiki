@@ -1,15 +1,21 @@
+## Tabela de Cenário
 | | | |
 |-|-|-|
 | Cenário 1 | Fluxo Principal |  |
 | Cenário 2 | Fluxo Principal | Fluxo de Exceção |
 
-| Decisão | Cenário 1 | Cenário 2 |
-|-|-|-|
-| Input errado | N | S |
+## Tabela de Decisão
+| ID | 1 | 2 |
+| - | - | - |
+| Name | válido | inválido |
+| Email | válido | inválido |
+| Password | válido | válido |
+| Phone Number | válido | válido  |
+| Location | válido | válido |
+| Tecla | Submit | Submit |
+| Pós Condição | Página perfil do usuário | ERROR: dados |
 
-| Ação | Cenário 1 | Cenário 2 |
-|-|-|-|
-| Notificar qual o input fornecido que está errado | N | S |
+## Fluxo de Teste
 
 | | |
 |-|-|
