@@ -9,8 +9,8 @@
 | Input errado | N | S | N |
 | Dinheiro insuficiente | N | N | S |
 
-| Ação | Cenário 1 | Cenário 2 |
-|-|-|-|
+| Ação | Cenário 1 | Cenário 2 | Cenário 3 |
+|-|-|-|-|
 | Notificar qual o input fornecido que está errado | N | S | N |
 | Notificar que o dinheiro é insuficiente | N | N | S |
 
