@@ -21,7 +21,7 @@
 |-|-|
 | Contador: | 001 |
 | Criticidade: | Alta |
-| Localização: |  |
+| Localização: | Aplicação |
 | Objetos de Teste: | Operações referentes a criação de usuário. |
 | Casos de Teste: | Testar a criação de um usuário.|
 | Pré-Condição: | - |
@@ -32,7 +32,7 @@
 |-|-|
 | Contador: | 002 |
 | Criticidade: | Alta |
-| Localização: |  |
+| Localização: | Aplicação |
 | Objetos de Teste: | Operações referentes a criação de usuário. |
 | Casos de Teste: | Testar a criação de um usuário com dados inválidos. |
 | Pré-Condição: | - |
