@@ -11,7 +11,7 @@
 
 | Ação | Cenário 1 | Cenário 2 | Cenário 3 |
 |-|-|-|-|
-| Impedimento de reseverva e recomendação de outro | N | S | N |
+| Impedimento de reserva e recomendação de outro | N | S | N |
 | Não envio dos emails | N | N | S |
 
 | | |
