@@ -34,7 +34,7 @@
 |-|-|
 | Contador: | 002 |
 | Criticidade: | Média |
-| Localização: | |
+| Localização: | Aplicação |
 | Objetos de Teste: | Operações referentes a busca de playground. |
 | Casos de Teste: | Buscar playgrounds caso não haja playground próximos |
 | Pré-Condição: | Ter uma conta criada com a permissão de "Player", estar logado e existirem playgrounds cadastrados e disponíveis. |
