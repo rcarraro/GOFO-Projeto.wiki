@@ -15,6 +15,11 @@
 | Tecla | Submit | Submit |
 | Pós Condição | Página perfil do usuário | ERROR: dados inválidos |
 
+## Tabela de Ação
+| Ação | Cenário 1 | Cenário 2 |
+|-|-|-|
+| Notificar qual o input fornecido que está errado | N | S |
+
 ## Fluxo de Teste
 
 | | |
