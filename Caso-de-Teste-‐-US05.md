@@ -47,7 +47,7 @@
 |-|-|
 | Contador: | 003 |
 | Criticidade: | Alta |
-| Localização: | |
+| Localização: | Aplicação |
 | Objetos de Teste: | Operações referentes a pagamento de um playground. |
 | Casos de Teste: | Tentar pagar sem dinheiro suficiente |
 | Pré-Condição: | Ser registrado como "Player", ter um agendamento, possuir um caldo menor ao valor do agendamento e estar na página "Ewallet" |
