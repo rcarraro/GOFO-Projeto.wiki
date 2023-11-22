@@ -1,21 +1,30 @@
+## Tabela de Cenário
 | | | |
 |-|-|-|
 | Cenário 1 | Fluxo Principal |  |
 | Cenário 2 | Fluxo Principal | Fluxo de Exceção |
 
-| Decisão | Cenário 1 | Cenário 2 |
-|-|-|-|
-| Campo vazio | N | S |
+## Tabela de Decisão
+| ID | 1 | 2 |
+| - | - | - |
+| Place | válido | inválido |
+| Size | válido | inválido |
+| Available Slots | válido | inválido |
+| Price per Hour | válido | inválido |
+| Cancellation period | válido | inválido |
+| Tecla | Submit request to admin | Submit request to admin |
+| Pós Condição | Página perfil do usuário | ERROR: dados inválidos |
 
 | Ação | Cenário 1 | Cenário 2 |
 |-|-|-|
 | Notificar qual campo não foi preenchido | N | S |
 
+## Fluxo de Teste
 | | |
 |-|-|
 | Contador: | 001 |
 | Criticidade: | Alta |
-| Localização: |  |
+| Localização: | Aplicação |
 | Objetos de Teste: | Operações referentes a adição de um playground. |
 | Casos de Teste: | Testar a criação de um playground |
 | Pré-Condição: | - |
@@ -26,7 +35,7 @@
 |-|-|
 | Contador: | 002 |
 | Criticidade: | Média |
-| Localização: |  |
+| Localização: | Aplicação |
 | Objetos de Teste: | Operações referentes a adição de um playground. |
 | Casos de Teste: | Testes a criação de um playgrpund com campos vazios. |
 | Pré-Condição: | - |
